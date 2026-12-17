@@ -1,1 +1,1 @@
-# Apo-EQ-releases
+# ApoEQ-releases
