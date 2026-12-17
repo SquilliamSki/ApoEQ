@@ -7,11 +7,11 @@
 **A modern, friendly front end for Equalizer APO on Windows.**<br>
 Tune your headphones, speakers and mics, keep every version of your EQ, and find out by ear whether it really sounds better.
 
-[![Latest release](https://img.shields.io/github/v/release/SquilliamSki/ApoEQ-releases?label=latest&color=ff7a5c)](https://github.com/SquilliamSki/ApoEQ-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/SquilliamSki/ApoEQ?label=latest&color=ff7a5c)](https://github.com/SquilliamSki/ApoEQ/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3ddc97)
 ![Needs Equalizer APO](https://img.shields.io/badge/needs-Equalizer%20APO-555)
 
-[**Download the latest version**](https://github.com/SquilliamSki/ApoEQ-releases/releases/latest) · [Install](#install) · [Features](#features) · [FAQ](#faq)
+[**Download the latest version**](https://github.com/SquilliamSki/ApoEQ/releases/latest) · [Install](#install) · [Features](#features) · [FAQ](#faq)
 
 <img src="assets/screenshots/main-dark.png" width="900" alt="ApoEQ main window in the dark theme">
 <br><sub>Screenshots show sample presets and devices.</sub>
@@ -72,7 +72,7 @@ You can set the number of rounds, how often it switches (or switch yourself), an
 
 **1. Install Equalizer APO first.** Download it from [SourceForge](https://sourceforge.net/projects/equalizerapo/). Its Configurator asks which devices to use: tick your headphones' output (or DAC) and your speakers, plus any mic you want to EQ under **Capture devices**. Restart Windows when it asks. Already using it with Peace? You're set.
 
-**2. Download ApoEQ.** On the [latest release](https://github.com/SquilliamSki/ApoEQ-releases/releases/latest), under **Assets**, download `ApoEQ_<version>_x64-setup.exe`. (Skip `latest.json`; that's for the updater.)
+**2. Download ApoEQ.** On the [latest release](https://github.com/SquilliamSki/ApoEQ/releases/latest), under **Assets**, download `ApoEQ_<version>_x64-setup.exe`. (Skip `latest.json`; that's for the updater.)
 
 **3. Run the installer.** It installs for your Windows user only and doesn't need admin rights.
 
@@ -113,7 +113,7 @@ First open Settings and choose **Disconnect**, which puts Equalizer APO's config
 
 ## Early days
 
-ApoEQ is new and has mostly been used on one PC so far. The core EQ works well; newer parts such as mics, per-app switching and the updater have seen little real-world use yet. If something doesn't work, please [open an issue](https://github.com/SquilliamSki/ApoEQ-releases/issues) saying what you did and what happened.
+ApoEQ is new and has mostly been used on one PC so far. The core EQ works well; newer parts such as mics, per-app switching and the updater have seen little real-world use yet. If something doesn't work, please [open an issue](https://github.com/SquilliamSki/ApoEQ/issues) saying what you did and what happened.
 
 This repository holds the release downloads.
 
