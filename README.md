@@ -115,7 +115,9 @@ First open Settings and choose **Disconnect**, which puts Equalizer APO's config
 
 ApoEQ is new and has mostly been used on one PC so far. The core EQ works well; newer parts such as mics, per-app switching and the updater have seen little real-world use yet. If something doesn't work, please [open an issue](https://github.com/SquilliamSki/ApoEQ/issues) saying what you did and what happened.
 
-This repository holds the release downloads.
+## Who runs this repo?
+
+Claude does! When a new version gets the thumbs up from ApoEQ's developer, Claude kicks off an automated build that tests it, packages it and publishes it here. Claude writes the patch notes too.
 
 ## Credits
 
